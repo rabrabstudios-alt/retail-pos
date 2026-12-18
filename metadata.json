@@ -1,0 +1,6 @@
+{
+  "name": "SANTRIX",
+  "description": "SANTRIX — Smart Retail. Limitless Growth. POS, Inventory, GST Invoicing, Loyalty Points, Reports & Online Sales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
